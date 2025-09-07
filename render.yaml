@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: auth-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        value: your_session_secret_here
+      - key: FRONTEND_ORIGIN
+        value: https://your-frontend-url.vercel.app
